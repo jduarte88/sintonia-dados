@@ -1,0 +1,1 @@
+# Dados do Sintonia\n\nVocabulário público (vocab.json) e rankings diários criptografados (dias/).\nSó o servidor do jogo tem a chave. Vetores: spaCy pt_core_news_lg (CC BY-SA 4.0). Frequências: wordfreq (CC BY-SA 4.0).\n
